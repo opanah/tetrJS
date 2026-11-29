@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>tetrJS</title>
+
+    <link rel="stylesheet" type="text/css" href="style.css">
+
+    <script src="libraries/p5.min.js"></script>
+    <!-- <script src="libraries/p5.sound.min.js"></script> -->
+    <script src="game.js"></script>
+    <script src="menu.js"></script>
+  </head>
+
+  <body>
+    <div id="mainmenudiv">
+      <h1>tetrJS</h1>
+      <p>This is an unifinished build and may not work!</p>
+      <button onclick="showGame()">Start</button>
+      <button onclick="showOptions()">Options</button>
+    </div>
+    <div id="optionsdiv" hidden>
+      <div class="flex_row">
+        <div class="flex_column">
+          <strong>DAS (ms):</strong>
+          <br>
+          <em class="small">(delay before input repeats)</em>
+        </div>
+        <div class="flex_column">
+          <input>
+        </div>
+      </div>
+      <div class="flex_row">
+        <div class="flex_column">
+          <strong>ARR (ms):</strong>
+          <br>
+          <em class="small">(speed at which keypresses repeat)</em>
+        </div>
+        <div class="flex_column">
+          <input>
+        </div>
+      </div>
+      <div class="flex_row">
+        <div class="flex_column">
+          <strong>Soft drop speed:</strong>
+          <br>
+          <em class="small">(multiplier of gravity on soft drop)</em>
+        </div>
+        <div class="flex_column">
+          <input>
+        </div>
+      </div>
+      <br>
+      <button onclick="showMain()">Back</button>
+    </div>
+    <div id="gamediv" hidden>
+      <canvas id="game"></canvas>
+      <button onclick="showMain()">Back</button>
+    </div>
+    
+  </body>
+</html>
