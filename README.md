@@ -10,7 +10,7 @@ This project is a work-in-progress version that is designed to be able to play a
 <br><br>
 <img src="./assets/old_demo.gif" width="200">
 <br>
-A recording of the old version of the project
+*A recording of the old version of the project*
 ## Features
 - Adjustable handling settings like ARR, DAS, SDS
 - Random piece generation with default to 7-bag selection to match the modern standard ruleset
