@@ -7,6 +7,10 @@
 - [Acknowledgements](#acknowledgements)
 ## About
 This project is a work-in-progress version that is designed to be able to play and be embedded client-side on a website using only JavaScript. It is based on an older project that I made when I was initially learning JavaScript, which had fewer features, and was made to run inside a library that no longer exists. I decided to update the project using a new library, p5.js, as well as re-do some of the old code using better technique. The reason I chose to use p5 is that it is similar to the old library that the project was using before.
+<br><br>
+<img src="./assets/old_demo.gif" width="200">
+<br>
+A recording of the old version of the project
 ## Features
 - Adjustable handling settings like ARR, DAS, SDS
 - Random piece generation with default to 7-bag selection to match the modern standard ruleset
